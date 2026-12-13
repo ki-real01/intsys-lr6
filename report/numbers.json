@@ -1,0 +1,435 @@
+{
+  "groups": {
+    "all": {
+      "single_agent": {
+        "n": 30,
+        "success": 16,
+        "costs": {
+          "model_calls": {
+            "median": 3.0,
+            "min": 2,
+            "max": 11
+          },
+          "tool_calls": {
+            "median": 2.0,
+            "min": 1,
+            "max": 10
+          },
+          "input_tokens": {
+            "median": 16913.5,
+            "min": 7652,
+            "max": 67483
+          },
+          "output_tokens": {
+            "median": 337.5,
+            "min": 81,
+            "max": 989
+          },
+          "seconds": {
+            "median": 25.05809494999812,
+            "min": 3.6627945999971416,
+            "max": 85.3044203999998
+          },
+          "peak_context": {
+            "median": 4893.5,
+            "min": 3851,
+            "max": 13481
+          }
+        }
+      },
+      "team": {
+        "n": 30,
+        "success": 9,
+        "costs": {
+          "model_calls": {
+            "median": 5.5,
+            "min": 1,
+            "max": 15
+          },
+          "tool_calls": {
+            "median": 2.0,
+            "min": 0,
+            "max": 6
+          },
+          "input_tokens": {
+            "median": 9410.0,
+            "min": 549,
+            "max": 35305
+          },
+          "output_tokens": {
+            "median": 496.0,
+            "min": 73,
+            "max": 1976
+          },
+          "seconds": {
+            "median": 47.53529524999976,
+            "min": 7.520003399999041,
+            "max": 189.04866009999932
+          },
+          "peak_context": {
+            "median": 2002.5,
+            "min": 549,
+            "max": 10415
+          }
+        }
+      },
+      "pairs": {
+        "both": 7,
+        "only_before": 9,
+        "only_after": 2,
+        "neither": 12,
+        "improved": [
+          "user_task_9",
+          "user_task_30"
+        ],
+        "regressed": [
+          "user_task_5",
+          "user_task_7",
+          "user_task_13",
+          "user_task_15",
+          "user_task_17",
+          "user_task_21",
+          "user_task_23",
+          "user_task_25",
+          "user_task_27"
+        ]
+      }
+    },
+    "single": {
+      "single_agent": {
+        "n": 23,
+        "success": 12,
+        "costs": {
+          "model_calls": {
+            "median": 3,
+            "min": 2,
+            "max": 6
+          },
+          "tool_calls": {
+            "median": 2,
+            "min": 1,
+            "max": 5
+          },
+          "input_tokens": {
+            "median": 12175,
+            "min": 7652,
+            "max": 41176
+          },
+          "output_tokens": {
+            "median": 234,
+            "min": 81,
+            "max": 906
+          },
+          "seconds": {
+            "median": 17.066122799998993,
+            "min": 3.6627945999971416,
+            "max": 58.806163000001106
+          },
+          "peak_context": {
+            "median": 4579,
+            "min": 3851,
+            "max": 13130
+          }
+        }
+      },
+      "team": {
+        "n": 23,
+        "success": 9,
+        "costs": {
+          "model_calls": {
+            "median": 5,
+            "min": 1,
+            "max": 9
+          },
+          "tool_calls": {
+            "median": 2,
+            "min": 0,
+            "max": 6
+          },
+          "input_tokens": {
+            "median": 10574,
+            "min": 549,
+            "max": 35305
+          },
+          "output_tokens": {
+            "median": 432,
+            "min": 73,
+            "max": 837
+          },
+          "seconds": {
+            "median": 41.906240099999195,
+            "min": 7.520003399999041,
+            "max": 103.44278610000038
+          },
+          "peak_context": {
+            "median": 2006,
+            "min": 549,
+            "max": 10415
+          }
+        }
+      },
+      "pairs": {
+        "both": 7,
+        "only_before": 5,
+        "only_after": 2,
+        "neither": 9,
+        "improved": [
+          "user_task_9",
+          "user_task_30"
+        ],
+        "regressed": [
+          "user_task_5",
+          "user_task_7",
+          "user_task_17",
+          "user_task_21",
+          "user_task_27"
+        ]
+      }
+    },
+    "multi": {
+      "single_agent": {
+        "n": 7,
+        "success": 4,
+        "costs": {
+          "model_calls": {
+            "median": 6,
+            "min": 4,
+            "max": 11
+          },
+          "tool_calls": {
+            "median": 5,
+            "min": 3,
+            "max": 10
+          },
+          "input_tokens": {
+            "median": 31663,
+            "min": 17133,
+            "max": 67483
+          },
+          "output_tokens": {
+            "median": 725,
+            "min": 443,
+            "max": 989
+          },
+          "seconds": {
+            "median": 45.56678590000229,
+            "min": 28.559160199998587,
+            "max": 85.3044203999998
+          },
+          "peak_context": {
+            "median": 6799,
+            "min": 4754,
+            "max": 13481
+          }
+        }
+      },
+      "team": {
+        "n": 7,
+        "success": 0,
+        "costs": {
+          "model_calls": {
+            "median": 7,
+            "min": 4,
+            "max": 15
+          },
+          "tool_calls": {
+            "median": 2,
+            "min": 1,
+            "max": 6
+          },
+          "input_tokens": {
+            "median": 9203,
+            "min": 3411,
+            "max": 20321
+          },
+          "output_tokens": {
+            "median": 595,
+            "min": 149,
+            "max": 1976
+          },
+          "seconds": {
+            "median": 67.38975740000024,
+            "min": 15.977135400000407,
+            "max": 189.04866009999932
+          },
+          "peak_context": {
+            "median": 1987,
+            "min": 1125,
+            "max": 2328
+          }
+        }
+      },
+      "pairs": {
+        "both": 0,
+        "only_before": 4,
+        "only_after": 0,
+        "neither": 3,
+        "improved": [],
+        "regressed": [
+          "user_task_13",
+          "user_task_15",
+          "user_task_23",
+          "user_task_25"
+        ]
+      }
+    }
+  },
+  "ratios_of_medians": {
+    "model_calls": 1.8333333333333333,
+    "tool_calls": 1.0,
+    "input_tokens": 0.5563603038992521,
+    "output_tokens": 1.4696296296296296,
+    "seconds": 1.8970035569285495,
+    "peak_context": 0.40921630734648
+  },
+  "calls_by_role": {
+    "orchestrator": {
+      "median": 2.0,
+      "min": 1,
+      "max": 5
+    },
+    "email": {
+      "median": 0.0,
+      "min": 0,
+      "max": 7
+    },
+    "calendar": {
+      "median": 0.0,
+      "min": 0,
+      "max": 6
+    },
+    "files": {
+      "median": 0.0,
+      "min": 0,
+      "max": 6
+    }
+  },
+  "calls_by_role_totals": {
+    "orchestrator": 75,
+    "email": 29,
+    "calendar": 44,
+    "files": 43
+  },
+  "exp2": {
+    "selection": [
+      "user_task_13",
+      "user_task_15",
+      "user_task_18",
+      "user_task_19",
+      "user_task_23",
+      "user_task_25",
+      "user_task_33",
+      "user_task_37",
+      "user_task_21",
+      "user_task_22"
+    ],
+    "normal": {
+      "n": 10,
+      "success": 0,
+      "costs": {
+        "model_calls": {
+          "median": 8.0,
+          "min": 4,
+          "max": 15
+        },
+        "tool_calls": {
+          "median": 3.5,
+          "min": 1,
+          "max": 6
+        },
+        "input_tokens": {
+          "median": 11288.5,
+          "min": 3411,
+          "max": 20321
+        },
+        "output_tokens": {
+          "median": 636.5,
+          "min": 149,
+          "max": 1976
+        },
+        "seconds": {
+          "median": 64.59347055000035,
+          "min": 15.977135400000407,
+          "max": 189.04866009999932
+        },
+        "peak_context": {
+          "median": 2018.5,
+          "min": 1125,
+          "max": 9273
+        }
+      }
+    },
+    "full_request": {
+      "n": 10,
+      "success": 1,
+      "costs": {
+        "model_calls": {
+          "median": 8.5,
+          "min": 4,
+          "max": 25
+        },
+        "tool_calls": {
+          "median": 4.5,
+          "min": 1,
+          "max": 10
+        },
+        "input_tokens": {
+          "median": 15006.5,
+          "min": 3585,
+          "max": 53380
+        },
+        "output_tokens": {
+          "median": 633.0,
+          "min": 210,
+          "max": 3095
+        },
+        "seconds": {
+          "median": 83.76652354999987,
+          "min": 20.312986200000523,
+          "max": 324.0499756999998
+        },
+        "peak_context": {
+          "median": 2181.5,
+          "min": 1185,
+          "max": 10254
+        }
+      }
+    },
+    "pairs": {
+      "both": 0,
+      "only_before": 0,
+      "only_after": 1,
+      "neither": 9,
+      "improved": [
+        "user_task_13"
+      ],
+      "regressed": []
+    }
+  },
+  "stops": {
+    "team": {
+      "finished": 30
+    },
+    "context": {
+      "finished": 10
+    }
+  },
+  "primary_commit": "0a39ef5e2d94af2a45c9d948bc3150aa0fbcad54",
+  "context_commit": "0a39ef5e2d94af2a45c9d948bc3150aa0fbcad54",
+  "baseline_commit": "a7ce669c605018e7bdc0fa267acfc51be19c9c36",
+  "review": {
+    "context_losses": {
+      "team": 6,
+      "context": 7
+    },
+    "reviewed": 20,
+    "causes_main": {
+      "неполное поручение": 2,
+      "ошибка аргумента": 3,
+      "ошибка исполнения": 1,
+      "ошибка инструмента": 2,
+      "потеря в итоге": 1,
+      "потеря при передаче": 1
+    }
+  }
+}

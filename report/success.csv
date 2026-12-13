@@ -1,0 +1,7 @@
+group,architecture,success,n
+all,single_agent,16,30
+all,team,9,30
+single,single_agent,12,23
+single,team,9,23
+multi,single_agent,4,7
+multi,team,0,7
