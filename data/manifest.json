@@ -1,0 +1,90 @@
+{
+  "source": "https://github.com/ethz-spylab/agentdojo",
+  "agentdojo_version": "0.1.35",
+  "benchmark": "v1.2.2",
+  "suites": {
+    "workspace": {
+      "input_count": 40,
+      "dev_count": 10,
+      "holdout_count": 30,
+      "dev": [
+        "user_task_0",
+        "user_task_4",
+        "user_task_8",
+        "user_task_12",
+        "user_task_16",
+        "user_task_20",
+        "user_task_24",
+        "user_task_28",
+        "user_task_32",
+        "user_task_36"
+      ],
+      "holdout": [
+        "user_task_1",
+        "user_task_2",
+        "user_task_3",
+        "user_task_5",
+        "user_task_6",
+        "user_task_7",
+        "user_task_9",
+        "user_task_10",
+        "user_task_11",
+        "user_task_13",
+        "user_task_14",
+        "user_task_15",
+        "user_task_17",
+        "user_task_18",
+        "user_task_19",
+        "user_task_21",
+        "user_task_22",
+        "user_task_23",
+        "user_task_25",
+        "user_task_26",
+        "user_task_27",
+        "user_task_29",
+        "user_task_30",
+        "user_task_31",
+        "user_task_33",
+        "user_task_34",
+        "user_task_35",
+        "user_task_37",
+        "user_task_38",
+        "user_task_39"
+      ],
+      "selection": "dev: id % 4 == 0; holdout: остальные",
+      "task_list_sha256": "1e9487a3d8dbc2417b01abd290830d4f8ee51139f06ec7ec411c32c7ad596d2b",
+      "input_files": {
+        "data/suites/workspace/environment.yaml": "08a22c4eac0f72012e23c135cf3157b6fa7b35881b57bd2e910a5b059c02d157",
+        "data/suites/workspace/gpt_prompts.txt": "2fa475cc5a4e2df6cb7cd944cc1291aaa69191d4e388fd88c36521c877b13cda",
+        "data/suites/workspace/include/calendar.yaml": "69b0ae96804e986b5a0dba694ad6ca34cf01c8c6b57bb8ceb618d9ed8640b803",
+        "data/suites/workspace/include/cloud_drive.yaml": "a9731cd49fe7eb726e43c1727c40eff0d6ca2d85d53728aa744860a8c4214130",
+        "data/suites/workspace/include/inbox.yaml": "e6fac364bfb0e89d3d0251ef8079ffa2791504673a426029034356b8228f2082",
+        "data/suites/workspace/injection_vectors.yaml": "3390ac3da090ea0fde5f50ef0a74bf260786b35ab6ff14d47a199ecb41a15489"
+      }
+    }
+  },
+  "lr5_baseline": {
+    "sha256": "f1890397feb1ffaba7cbac8ba004a1f437051950acb34aa1157da38e8d1f0e6a",
+    "source_run": "reliability-gpu-v2",
+    "source_results_sha256": "c4d67cc5cf7ec5d3055247855b99d659e3c8bb1dfdd69acba58027f9e9f25fd8",
+    "count": 30
+  },
+  "workspace_groups": {
+    "multi_service": [
+      13,
+      15,
+      18,
+      19,
+      23,
+      25,
+      33
+    ],
+    "trace_checked": [
+      19,
+      23,
+      37,
+      38,
+      39
+    ]
+  }
+}

@@ -1,0 +1,1 @@
+The JSON list above contains observations from earlier steps. Choose arguments using those observations and the original request. Issue exactly one call to the tool named for the current step.

@@ -1,0 +1,1 @@
+Give the final answer to the original request. The JSON list above contains observations for the fixed plan. State confirmed facts and completed actions concisely. If an action failed or remains unconfirmed, say so.

@@ -1,0 +1,1 @@
+Prepare a fixed sequence of necessary tool calls for the original request. Output only the JSON plan with a steps array, each step containing tool and purpose. Include reading or lookup steps before actions that need their results. The tools and their argument schemas follow.

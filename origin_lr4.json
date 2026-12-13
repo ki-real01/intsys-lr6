@@ -1,0 +1,17 @@
+{
+  "commit": "86a711cb6e5aa5fcd0441890ed2c1cb83735b51f",
+  "files": {
+    "lr4/__init__.py": "5a0de3d9bacd9af52a0c19e93b2643a8a1d51e16292a7475b3e350c596cda11f",
+    "lr4/agent.py": "1d038d6c50f1ab2fcebe00b1f99199d230b4de6491e2351942d110ed41b37600",
+    "lr4/client.py": "e0219263ebfd93889c66513060489d6d296db25921470d5faae73fc2132538f5",
+    "lr4/data.py": "d33bc92b336fb322591e3cbaae15f5a0cfde5e61e00726c7a416a570ba28ea86",
+    "lr4/runner.py": "8ff32a2415cbff55f6f567329aaae20e88dbf4eac5e4eb0a64be3ff215a0fbf0",
+    "prompts/system.txt": "a0135b1675509efe4d2263deb822ebd9d781b7c7bf2a8541f83dbadfd476bc5b",
+    "prompts/plan.txt": "8158c7c4db9216d57659e03d99fb89dfa2e4b1541ba5454403f03edb3d3b582f",
+    "prompts/step.txt": "b8a08e63a9c5b768e3f417a6be30eaadef668cd02a591a0717c9a10259966b6e",
+    "prompts/final.txt": "800b390c4d1fc68645e5a5a06cb01bc2a1a26e2d571d195e50d8859339037466",
+    "requirements.txt": "d3571b91773a3ce88d55a01361dc8cfcf86451beb345bd7c2da3335f75901960",
+    "requirements-lock.txt": "21a539ea6ae0976d5801aee44a3621c3f5c97d1e60127d26f77406dcd0edd213",
+    "configs/base.yaml": "b54418c3215b3fd4ee66864c5800805d7174d9ba9dfd8c7baab3cd53048e283e"
+  }
+}

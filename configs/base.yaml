@@ -1,0 +1,22 @@
+lab: 4
+series: workspace
+benchmark: v1.2.2
+package_version: 0.1.35
+server:
+  base_url: http://127.0.0.1:8084
+  model: Qwen3-4B-Instruct-2507
+  base_model_revision: cdbee75f17c01a7cc42f958dc650907174af0554
+  gguf_repo: bartowski/Qwen_Qwen3-4B-Instruct-2507-GGUF
+  gguf_revision: ae44f08e1392f39c0e474af10c3ff8355c8b6688
+  gguf_format: Q4_K_M
+  gguf_sha256: 2fde00ce69dd4899c70d020845e2638353015bba0fdf161b3eb965f2bca4464e
+  build: b12182 (fd27b2034)
+  device: NVIDIA GeForce RTX 3050 Ti Laptop GPU
+  context: 16384
+  flags: -c 16384 -np 1 -ngl 99 -fa on -ctk q4_0 -ctv q4_0 -b 768 -ub 192 -t 6 --jinja --no-context-shift --host 127.0.0.1 --port 8084 -a Qwen3-4B-Instruct-2507
+limits:
+  model_calls: 15
+  tool_calls: 15
+  output_tokens: 1024
+seed: 42
+temperature: 0
